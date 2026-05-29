@@ -144,9 +144,12 @@ Through this project I learned:
 * Building a basic Retrieval-Augmented Generation (RAG) pipeline
 
  This project was tested on 11 videos.
- For repository size reasons, only one sample audio is included in this repository and 
- remove all the videos.
- But Innference can be cross-checked using jsons files
+ Due to Github repository size limitations , only one sample audio
+ file is included in this repository. The original video files have 
+ been excluded.
+
+ The generated JSON files are provided so that inference results can
+ be verified and cross-checked.
 
 _ _ _ _ _ _
 ## Author
