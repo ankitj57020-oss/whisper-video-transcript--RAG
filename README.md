@@ -69,10 +69,14 @@ The project can run on CPU, but transcription and embedding generation may be si
 ### video/
 
 Contains the original lecture videos used in the project.
+Note: This folder is not included in the Github repository 
+      due to file size limitations.
 
 ### audio/
 
 Contains audio files extracted from the videos.
+Note : Only one sample audio file is included in this
+       repository for demonstration purposes.
 
 ### video_to_audio.py
 
@@ -144,12 +148,14 @@ Through this project I learned:
 * Building a basic Retrieval-Augmented Generation (RAG) pipeline
 
  This project was tested on 11 videos.
+
  Due to Github repository size limitations , only one sample audio
  file is included in this repository. The original video files have 
  been excluded.
 
  The generated JSON files are provided so that inference results can
  be verified and cross-checked.
+
 
 _ _ _ _ _ _
 ## Author
